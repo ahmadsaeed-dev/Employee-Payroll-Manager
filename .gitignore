@@ -1,0 +1,19 @@
+# Visual Studio workspace and per-user preferences
+.vs/
+*.user
+*.suo
+*.VC.db
+
+# Generated build directories and binaries
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+/payroll
+/a.out
