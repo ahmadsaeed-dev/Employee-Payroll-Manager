@@ -1,6 +1,6 @@
 # Employee Payroll Manager
 
-A C++ console program that calculates gross pay for hourly employees. Enter a name, ID, hourly rate and hours worked for each person, then use the menu to view the total, look up a name by ID or print the payroll report.
+A C++20 console program that calculates gross pay for hourly employees. Enter a name, ID, hourly rate and hours worked for each person, then use the menu to view the total, look up a name by ID or print the payroll report.
 
 ## Build and run
 
